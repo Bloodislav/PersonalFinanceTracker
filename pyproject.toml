@@ -1,0 +1,27 @@
+[tool.poetry]
+name = "personalfinancetrackerapi"
+version = "0.1.0"
+description = ""
+authors = ["Ronin Shawanda <roninsha@student.21-school.ru>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.10"
+fastapi = "^0.116.1"
+uvicorn = "^0.35.0"
+pydantic = "^2.11.7"
+sqlalchemy = "^2.0.42"
+alembic = "^1.16.4"
+
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.4.1"
+httpx = "^0.28.1"
+black = "^25.1.0"
+isort = "^6.0.1"
+flake8 = "^7.3.0"
+pre-commit = "^4.2.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
